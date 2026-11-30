@@ -1,1 +1,143 @@
-[]
+[
+  {
+    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
+    "title": "Statistician, Data Scientist",
+    "company": "MERCURY RESEARCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.092Z",
+    "status": "scraped",
+    "tags": [
+      "Statistică",
+      "Data science"
+    ],
+    "matchPercentage": 88,
+    "reason": "Rolul vizează direct statistică și data science într-o companie de cercetare, fără cerințe de senioritate."
+  },
+  {
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "Python",
+      "machine learning"
+    ],
+    "matchPercentage": 85,
+    "reason": "Titlul de Data Scientist corespunde direct competențelor de programare statistică în Python și machine learning, fără indicatori de senioritate."
+  },
+  {
+    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
+    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
+    "company": "YARDI CALL CENTER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T14:53:18.158Z",
+    "status": "scraped",
+    "tags": [
+      "SQL",
+      "Power BI"
+    ],
+    "matchPercentage": 82,
+    "reason": "Sarcinile folosesc direct SQL, Power BI, statistică aplicată (teste A/B) și AI/ML, iar nivelul e mid cu ~3 ani experiență, entitatea „Call Center” fiind doar nume legal al unei firme de software."
+  },
+  {
+    "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
+    "title": "Analist Date ESG",
+    "company": "CARMISTIN AGRI S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.540Z",
+    "status": "scraped",
+    "tags": [
+      "colectare date",
+      "analiză date"
+    ],
+    "matchPercentage": 78,
+    "reason": "Colectarea, curățarea și validarea datelor ESG și definirea indicatorilor folosesc direct analiza datelor empirice și metodologia cercetării la nivel entry-level, deși munca se bazează pe Excel."
+  },
+  {
+    "url": "https://talentstream.ro/joburi/analist-vanzari",
+    "title": "Sales Analyst",
+    "company": "TALENT STREAM SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.544Z",
+    "status": "scraped",
+    "tags": [
+      "analiză date",
+      "business intelligence"
+    ],
+    "matchPercentage": 70,
+    "reason": "Analiza datelor pentru decizii comerciale se potrivește parțial cu business intelligence, într-un rol de analyst nu de vânzări."
+  },
+  {
+    "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
+    "title": "Market Research Executive",
+    "company": "MERCURY RESEARCH SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.092Z",
+    "status": "scraped",
+    "tags": [
+      "metodologie",
+      "analiză date"
+    ],
+    "matchPercentage": 70,
+    "reason": "Market Research Executive-entry care aplică metodologie de cercetare, analiză statistică și interpretarea datelor empirice."
+  },
+  {
+    "url": "https://talentstream.ro/joburi/analist-financiar",
+    "title": "Financial Analyst",
+    "company": "TALENT STREAM SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.544Z",
+    "status": "scraped",
+    "tags": [
+      "analiză predictivă",
+      "previziune"
+    ],
+    "matchPercentage": 68,
+    "reason": "Bugetele, prognozele și analiza performanței folosesc parțial analiza predictivă și previziunea, fără cerință de experiență superioară."
+  },
+  {
+    "url": "https://apply.workable.com/j/BBAE08F56C",
+    "title": "Business Analyst | Garmin Connect Team",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.545Z",
+    "status": "scraped",
+    "tags": [
+      "business intelligence",
+      "analiză date"
+    ],
+    "matchPercentage": 65,
+    "reason": "Rolul de Business Analyst pe un produs digital poate valorifica analiza de date și business intelligence, iar anunțul nu semnalează nivel senior."
+  }
+]
