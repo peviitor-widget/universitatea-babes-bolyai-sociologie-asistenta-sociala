@@ -8,50 +8,50 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "machine learning",
-      "Python"
+      "Machine Learning",
+      "Data Science"
     ],
-    "matchPercentage": 95,
-    "reason": "Working student în deep learning și data science, nivel de student și domeniu direct relevant."
+    "matchPercentage": 92,
+    "reason": "Rol de working student în deep learning și data science, potrivit direct competențelor de ML și AI."
   },
   {
-    "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
-    "title": "Statistician, Data Scientist",
-    "company": "MERCURY SERVICE SRL",
+    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
+    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "company": "ROPARDO SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T00:37:35.260Z",
+    "status": "scraped",
+    "tags": [
+      "SQL",
+      "Power BI"
+    ],
+    "matchPercentage": 88,
+    "reason": "Dezvoltator BI junior deschis studenților, cu activitate directă de analiză și vizualizare a datelor."
+  },
+  {
+    "url": "https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/",
+    "title": "Business Analyste RRHF / Cognos Analytics (with French)",
+    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-01T22:04:12.444Z",
+    "date": "2026-12-02T09:10:00.840Z",
     "status": "scraped",
     "tags": [
-      "statistică",
-      "data science"
+      "analiză date",
+      "vizualizare date"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol direct de statistician/data scientist care folosește statistică și analiză de date, fără cerință de experiență îndelungată."
-  },
-  {
-    "url": "https://apply.workable.com/j/06BAF3AE3A",
-    "title": "Data Scientist",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
-      "Python"
-    ],
-    "matchPercentage": 87,
-    "reason": "Poziție de data scientist care aplică direct machine learning, programare statistică și analiză predictivă."
+    "matchPercentage": 80,
+    "reason": "Rol de analiză și raportare în Cognos Analytics, aliniat direct cu competențele de analiză și vizualizare a datelor."
   },
   {
     "url": "https://www.edurom.ro/jobs/machine-learning-engineer-romania",
@@ -65,135 +65,11 @@
     "date": "2026-11-29T22:08:20.107Z",
     "status": "scraped",
     "tags": [
-      "machine learning",
-      "Python"
-    ],
-    "matchPercentage": 85,
-    "reason": "Machine Learning Engineer explicit mid-level, cu sarcini directe de ML și data science."
-  },
-  {
-    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Mexico-City-Mexico/Analytics-Engineer_JR1103",
-    "title": "Analytics Engineer",
-    "company": "YOUGOV CP ROMANIA S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:29:00.007Z",
-    "status": "scraped",
-    "tags": [
-      "Python",
-      "SQL"
-    ],
-    "matchPercentage": 85,
-    "reason": "Rolul de Analytics Engineer folosește direct Python, SQL și modelarea datelor pentru analiză și BI, la un nivel potrivit de mid."
-  },
-  {
-    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1",
-    "title": "AI / Machine Learning Engineer | Models That Guide Missions, Not Ads",
-    "company": "THALES DIS ROMANIA S.R.L.",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-07-09T00:00:00Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
-      "SQL"
-    ],
-    "matchPercentage": 82,
-    "reason": "AI/ML Engineer cu stack Python, SQL și framework-uri ML, potrivire directă de domeniu și nivel."
-  },
-  {
-    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171",
-    "title": "Research Executive - Public Sector &amp; Charities",
-    "company": "YOUGOV CP ROMANIA S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:29:00.007Z",
-    "status": "scraped",
-    "tags": [
-      "cercetare sociala",
-      "analiza cantitativa"
-    ],
-    "matchPercentage": 78,
-    "reason": "Research Executive cu design de chestionare si analiza cantitativa in sectorul public, nivel potrivit."
-  },
-  {
-    "url": "https://codertal.ro/careers/machine-learning-engineer-remote-european-union-b2b-contract",
-    "title": "Machine Learning Engineer (Remote, European Union) – B2B Contract",
-    "company": "CODERTAL S.R.L.",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.121Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
+      "Machine Learning",
       "Python"
     ],
     "matchPercentage": 78,
-    "reason": "Rol de Machine Learning Engineer cu sarcini directe de modelare ML, potrivit nivelului de absolvent/student avansat."
-  },
-  {
-    "url": "https://codertal.ro/careers/deep-learning-engineer-remote-european-union-b2b-contract",
-    "title": "Deep Learning Engineer (Remote, European Union) – B2B Contract",
-    "company": "CODERTAL S.R.L.",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.121Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
-      "AI"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de Deep Learning Engineer care aplică algoritmi avansați de ML/AI, în domeniul și la nivelul potrivit."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153669499-scholarship-in-ai-for-master-students",
-    "title": "Scholarship in AI for Master Students",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
-    "status": "scraped",
-    "tags": [
-      "AI",
-      "cercetare"
-    ],
-    "matchPercentage": 75,
-    "reason": "Bursă de cercetare AI pentru studenți master, aliniată cu competențele AI și cercetarea academică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/klAlhMfWAB",
-    "title": "Specialist Prognoza Energie Electrica",
-    "company": "NOVA POWER &amp; GAS S.A.",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T23:35:50Z",
-    "status": "scraped",
-    "tags": [
-      "serii de timp",
-      "analiză predictivă"
-    ],
-    "matchPercentage": 72,
-    "reason": "Rolul implică analiza consumurilor și elaborarea de prognoze, folosind direct competențe de serii de timp și analiză predictivă."
+    "reason": "Rol de Machine Learning Engineer la nivel mid, relevant pentru competențele de ML, deși descrierea este sumar."
   },
   {
     "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Bangalore/Research-Executive--Client-Service_JR1037",
@@ -206,29 +82,29 @@
     "date": "2026-11-30T18:29:00.007Z",
     "status": "scraped",
     "tags": [
-      "metodologia cercetarii",
-      "analiza date"
+      "analiză cantitativă",
+      "metodologia cercetării"
     ],
     "matchPercentage": 72,
-    "reason": "Research Executive cu analiza cantitativa si raportare, nivel si domeniu partial potrivite."
+    "reason": "Rol entry-level de cercetare cantitativă cu design de chestionar și analiză de date, relevant pentru competențele tale."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
-    "title": "AI and Cloud Development Engineer - Remote",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
+    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
+    "company": "YARDI CALL CENTER SRL",
     "location": [
-      "Timișoara",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T00:53:15.674Z",
     "status": "scraped",
     "tags": [
-      "AI",
-      "machine learning"
+      "analiză date",
+      "vizualizare date"
     ],
-    "matchPercentage": 70,
-    "reason": "AI and Cloud Development Engineer cu dezvoltare de soluții AI, potrivire parțială de domeniu și nivel."
+    "matchPercentage": 72,
+    "reason": "Rol de analiză digitală și de performanță relevant pentru analiza datelor, deși descrierea este incompletă și orientată spre marketing."
   },
   {
     "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
@@ -242,29 +118,11 @@
     "date": "2026-12-01T22:04:12.444Z",
     "status": "scraped",
     "tags": [
-      "analiza statistica",
-      "cercetare sociala"
+      "analiză statistică",
+      "metodologia cercetării"
     ],
     "matchPercentage": 68,
-    "reason": "Cercetare de piata cu analiza statistica (conjoint, perceptual mapping) la nivel de entry, potrivire partiala."
-  },
-  {
-    "url": "https://apply.workable.com/j/BBAE08F56C",
-    "title": "Business Analyst | Garmin Connect Team",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-01T22:04:12.443Z",
-    "status": "scraped",
-    "tags": [
-      "analiză date",
-      "SQL"
-    ],
-    "matchPercentage": 64,
-    "reason": "Business analyst într-o echipă de produs data-driven folosește parțial analiză de date și SQL, dar nu e strict știință de date."
+    "reason": "Cercetare de piață cantitativă cu analiză statistică și metodologie, la nivel entry, potrivită parțial."
   },
   {
     "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
@@ -277,10 +135,10 @@
     "date": "2026-11-29T21:16:40.540Z",
     "status": "scraped",
     "tags": [
-      "analiză de date",
-      "vizualizare date"
+      "analiză date",
+      "vizualizare"
     ],
-    "matchPercentage": 62,
-    "reason": "Rol de analist de date cu colectare, curățare și validare de date și raportare, potrivit parțial pe analiza datelor, dar limitat la Excel și domeniul ESG."
+    "matchPercentage": 65,
+    "reason": "Analist date ESG cu colectare, curățare, validare și raportare de date, potrivire parțială pe analiza datelor."
   }
 ]
