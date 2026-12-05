@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://apply.workable.com/j/06BAF3AE3A",
+    "title": "Data Scientist",
+    "company": "GARMIN SERV SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.406Z",
+    "status": "scraped",
+    "tags": [
+      "machine learning",
+      "analiză predictivă"
+    ],
+    "matchPercentage": 90,
+    "reason": "Rol direct de data science, cu modelare predictivă și machine learning, la nivel potrivit."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
+    "title": "Working student Deep Learning &amp; Data Science",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "machine learning",
+      "data science"
+    ],
+    "matchPercentage": 88,
+    "reason": "Program de student pentru deep learning și data science, potrivit direct competențelor tale AI/ML."
+  },
+  {
     "url": "https://mercury.ro/career/full-empoyment/statistician-data-scientist",
     "title": "Statistician, Data Scientist",
     "company": "MERCURY SERVICE SRL",
@@ -11,47 +47,47 @@
     "date": "2026-12-03T17:59:32.052Z",
     "status": "scraped",
     "tags": [
-      "Statistică",
-      "Python"
+      "data science",
+      "statistică"
     ],
     "matchPercentage": 85,
-    "reason": "Rolul de Statistician/Data Scientist se potriveste direct cu competentele tale de statistica si data science."
+    "reason": "Rol explicit de statistician/data scientist, direct pe competențele tale de analiză statistică și data science."
   },
   {
-    "url": "https://www.edurom.ro/jobs/machine-learning-engineer-romania",
-    "title": "Machine Learning Engineer Cluj Remote from Romania Mid Closed",
-    "company": "EDUROM SRL",
+    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
+    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "company": "ROPARDO SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T06:30:09.392Z",
+    "status": "scraped",
+    "tags": [
+      "Power BI",
+      "SQL"
+    ],
+    "matchPercentage": 85,
+    "reason": "Junior BI developer role open to students directly using data analysis, SQL and visualization skills."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153669499-scholarship-in-ai-for-master-students",
+    "title": "Scholarship in AI for Master Students",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.978Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "machine learning",
-      "Python"
+      "AI avansat",
+      "cercetare"
     ],
-    "matchPercentage": 85,
-    "reason": "Inginer ML la nivel mid, potrivire directă pe machine learning și programare statistică."
-  },
-  {
-    "url": "https://apply.workable.com/j/06BAF3AE3A",
-    "title": "Data Scientist",
-    "company": "GARMIN SERV SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.049Z",
-    "status": "scraped",
-    "tags": [
-      "Machine Learning",
-      "Python"
-    ],
-    "matchPercentage": 82,
-    "reason": "Pozitia de Data Scientist se aliniaza direct cu competentele tale de machine learning si analiza de date."
+    "matchPercentage": 76,
+    "reason": "Bursă pentru studenți master cu lucru pe teme AI alături de experți Bosch, relevantă și la nivel potrivit."
   },
   {
     "url": "https://mercury.ro/career/full-empoyment/market-research-executive",
@@ -65,29 +101,29 @@
     "date": "2026-12-03T17:59:32.052Z",
     "status": "scraped",
     "tags": [
-      "Cercetare socială",
-      "Analiză statistică"
+      "analiză statistică",
+      "metodologie cercetare"
     ],
-    "matchPercentage": 78,
-    "reason": "Rolul de cercetare de piață implică metodologie, analiză cantitativă și interpretarea datelor, potrivindu-se bine cu profilul tău la nivel entry/mid."
+    "matchPercentage": 73,
+    "reason": "Market research entry-level care folosește metodologie de cercetare și analiză statistică (conjoint, perceptual mapping)."
   },
   {
-    "url": "https://www.sostenia.ro/jobs/ai-engineer-agents-integrations-137",
-    "title": "AI Engineer – Agents &amp; Integrations",
-    "company": "SOSTENIA SRL",
+    "url": "https://holisun.com/cariere/asistent-de-cercetare",
+    "title": "Asistent de Cercetare",
+    "company": "HOLISUN SRL",
     "location": [
-      "București",
+      "Baia Mare",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.948Z",
+    "date": "2026-12-03T17:59:31.959Z",
     "status": "scraped",
     "tags": [
-      "AI solutions",
-      "Python"
+      "cercetare socială",
+      "analiză date"
     ],
-    "matchPercentage": 78,
-    "reason": "AI Engineer cu minim 3 ani experiență Python, potrivire pe AI și programare la limita superioară a nivelului mid."
+    "matchPercentage": 73,
+    "reason": "Asistent de cercetare entry-level într-o firmă cu data warehouse, potrivit pentru cercetare și analiză de date."
   },
   {
     "url": "https://cariere.carmistin.ro/jobs/analist-date-esg-bucuresti",
@@ -100,10 +136,46 @@
     "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "Analiză date",
-      "Vizualizare"
+      "analiză date",
+      "vizualizare"
+    ],
+    "matchPercentage": 68,
+    "reason": "Rol de analist de date cu colectare, curățare, validare și raportare, potrivit parțial competențelor."
+  },
+  {
+    "url": "https://ropardo.ro/careers/for-students/#applied-research",
+    "title": "Applied Research",
+    "company": "ROPARDO SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T06:30:09.392Z",
+    "status": "scraped",
+    "tags": [
+      "cercetare",
+      "AI"
     ],
     "matchPercentage": 65,
-    "reason": "Rolul de analist date ESG foloseste partial competentele tale de analiza si raportare a datelor, desi domeniul ESG este doar partial aliniat."
+    "reason": "Rol de cercetare aplicată într-o companie software, potrivit pentru metodologia de cercetare și tehnologii noi la nivel entry."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
+    "title": "AI and Cloud Development Engineer - Remote",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Timișoara",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:35:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "AI",
+      "Python"
+    ],
+    "matchPercentage": 64,
+    "reason": "Rol de inginer AI și cloud, parțial relevant prin competențele AI/Python, deși nivelul nu e explicit junior."
   }
 ]
