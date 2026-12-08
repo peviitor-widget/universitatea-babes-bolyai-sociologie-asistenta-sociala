@@ -8,31 +8,84 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "Machine Learning",
       "Data Science"
     ],
-    "matchPercentage": 92,
-    "reason": "Poziție de working student în deep learning și data science, aliniată direct cu competențele de ML, AI și analiză de date."
+    "matchPercentage": 88,
+    "reason": "Working student în deep learning și data science, domeniu direct și nivel potrivit pentru student."
   },
   {
-    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
-    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "url": "https://allcloud.io/careers/co/it-is/ED.57D/bi-developer/",
+    "title": "BI Developer",
+    "company": "ALLCLOUD ROMANIA SRL",
+    "location": [
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T09:37:32Z",
+    "status": "scraped",
+    "tags": [
+      "business intelligence",
+      "SQL"
+    ],
+    "matchPercentage": 87,
+    "reason": "Dezvoltator BI mid-level cu modelare de date, dashboard-uri și analiză self-service, direct relevant pentru competențele de BI și vizualizare."
+  },
+  {
+    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
+    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
+    "company": "YARDI CALL CENTER SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:07:28.848Z",
+    "status": "scraped",
+    "tags": [
+      "analiza date",
+      "vizualizare"
+    ],
+    "matchPercentage": 78,
+    "reason": "Analist de date pentru analytics digital si performanta, nivel mid acceptabil."
+  },
+  {
+    "url": "https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/",
+    "title": "Business Analyste RRHF / Cognos Analytics (with French)",
+    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:48:39.099Z",
+    "status": "scraped",
+    "tags": [
+      "BI",
+      "Cognos"
+    ],
+    "matchPercentage": 65,
+    "reason": "Analist BI pentru raportare HR in Cognos, potrivire partiala pe business intelligence si vizualizare."
+  },
+  {
+    "url": "https://ropardo.ro/careers/for-students/#applied-research",
+    "title": "Applied Research",
     "company": "ROPARDO SRL",
     "location": [
       "Sibiu",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T14:49:19.505Z",
+    "date": "2026-12-07T17:45:36.887Z",
     "status": "scraped",
     "tags": [
-      "Power BI",
-      "SQL"
+      "Cercetare aplicată",
+      "Analiză date"
     ],
-    "matchPercentage": 86,
-    "reason": "Rol junior BI deschis studenților, aliniat direct cu analiza datelor, SQL și vizualizarea în Power BI."
+    "matchPercentage": 62,
+    "reason": "Oportunitate de cercetare aplicată la nivel de entry/stagiu, parțial relevantă pentru competențele de cercetare și analiză."
   }
 ]
