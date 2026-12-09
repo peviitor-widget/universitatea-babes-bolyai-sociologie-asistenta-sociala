@@ -8,49 +8,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "Machine Learning",
-      "Data Science"
+      "machine learning",
+      "python"
+    ],
+    "matchPercentage": 95,
+    "reason": "Working student în Deep Learning și Data Science, potrivire directă de domeniu și nivel."
+  },
+  {
+    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1",
+    "title": "AI / Machine Learning Engineer | Models That Guide Missions, Not Ads",
+    "company": "THALES DIS ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-08T17:17:31Z",
+    "status": "scraped",
+    "tags": [
+      "machine learning",
+      "python"
     ],
     "matchPercentage": 88,
-    "reason": "Working student în deep learning și data science, domeniu direct și nivel potrivit pentru student."
+    "reason": "AI/ML Engineer cu Python, SQL și framework-uri ML, domeniu direct și nivel potrivit."
   },
   {
-    "url": "https://allcloud.io/careers/co/it-is/ED.57D/bi-developer/",
-    "title": "BI Developer",
-    "company": "ALLCLOUD ROMANIA SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
+    "title": "AI and Cloud Development Engineer - Remote",
+    "company": "ROBERT BOSCH SRL",
     "location": [
+      "Timișoara",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T09:37:32Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "business intelligence",
-      "SQL"
+      "ML",
+      "AI"
     ],
-    "matchPercentage": 87,
-    "reason": "Dezvoltator BI mid-level cu modelare de date, dashboard-uri și analiză self-service, direct relevant pentru competențele de BI și vizualizare."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
-    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:07:28.848Z",
-    "status": "scraped",
-    "tags": [
-      "analiza date",
-      "vizualizare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Analist de date pentru analytics digital si performanta, nivel mid acceptabil."
+    "matchPercentage": 72,
+    "reason": "Dezvoltare AI/cloud care valorifică competențele de ML și sisteme AI, la nivel de engineer."
   },
   {
     "url": "https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/",
@@ -61,31 +61,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:48:39.099Z",
+    "date": "2026-12-08T17:53:59.253Z",
     "status": "scraped",
     "tags": [
-      "BI",
-      "Cognos"
+      "business intelligence",
+      "analiză date"
     ],
-    "matchPercentage": 65,
-    "reason": "Analist BI pentru raportare HR in Cognos, potrivire partiala pe business intelligence si vizualizare."
+    "matchPercentage": 68,
+    "reason": "Analist BI cu Cognos Analytics, raportare și analiză de date, potrivire parțială pe business intelligence."
   },
   {
-    "url": "https://ropardo.ro/careers/for-students/#applied-research",
-    "title": "Applied Research",
-    "company": "ROPARDO SRL",
+    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
+    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
+    "company": "YARDI CALL CENTER SRL",
     "location": [
-      "Sibiu",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T17:45:36.887Z",
+    "date": "2026-12-08T17:32:00.179Z",
     "status": "scraped",
     "tags": [
-      "Cercetare aplicată",
-      "Analiză date"
+      "analiză date",
+      "vizualizare"
     ],
-    "matchPercentage": 62,
-    "reason": "Oportunitate de cercetare aplicată la nivel de entry/stagiu, parțial relevantă pentru competențele de cercetare și analiză."
+    "matchPercentage": 60,
+    "reason": "Analiză de performanță și date de marketing, potrivire parțială pe analiză și vizualizare de date."
   }
 ]
