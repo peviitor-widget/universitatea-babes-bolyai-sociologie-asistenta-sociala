@@ -8,49 +8,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
       "machine learning",
-      "python"
+      "Python"
     ],
-    "matchPercentage": 95,
-    "reason": "Working student în Deep Learning și Data Science, potrivire directă de domeniu și nivel."
+    "matchPercentage": 92,
+    "reason": "Poziție de working student în deep learning și data science, direct aliniată competențelor tale de ML și programare Python."
   },
   {
-    "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/details/AI---Machine-Learning-Engineer---Models-That-Guide-Missions--Not-Ads_R0333980-1",
-    "title": "AI / Machine Learning Engineer | Models That Guide Missions, Not Ads",
-    "company": "THALES DIS ROMANIA S.R.L.",
+    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
+    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "company": "ROPARDO SRL",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-08T17:17:31Z",
-    "status": "scraped",
-    "tags": [
-      "machine learning",
-      "python"
-    ],
-    "matchPercentage": 88,
-    "reason": "AI/ML Engineer cu Python, SQL și framework-uri ML, domeniu direct și nivel potrivit."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149562729-ai-and-cloud-development-engineer-remote",
-    "title": "AI and Cloud Development Engineer - Remote",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
+      "Sibiu",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T19:34:00.939Z",
     "status": "scraped",
     "tags": [
-      "ML",
-      "AI"
+      "Power BI",
+      "SQL"
     ],
-    "matchPercentage": 72,
-    "reason": "Dezvoltare AI/cloud care valorifică competențele de ML și sisteme AI, la nivel de engineer."
+    "matchPercentage": 88,
+    "reason": "Rol junior BI deschis studenților, axat pe transformarea datelor în insight-uri de business, potrivit direct cu BI și analiza datelor."
   },
   {
     "url": "https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/",
@@ -61,31 +44,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:53:59.253Z",
+    "date": "2026-12-09T20:16:44.535Z",
     "status": "scraped",
     "tags": [
-      "business intelligence",
-      "analiză date"
+      "Power BI",
+      "SQL"
     ],
     "matchPercentage": 68,
-    "reason": "Analist BI cu Cognos Analytics, raportare și analiză de date, potrivire parțială pe business intelligence."
-  },
-  {
-    "url": "https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics",
-    "title": "Marketing Analyst II – Digital &amp; Performance Analytics",
-    "company": "YARDI CALL CENTER SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:32:00.179Z",
-    "status": "scraped",
-    "tags": [
-      "analiză date",
-      "vizualizare"
-    ],
-    "matchPercentage": 60,
-    "reason": "Analiză de performanță și date de marketing, potrivire parțială pe analiză și vizualizare de date."
+    "reason": "Rol de analiză BI/reporting (Cognos, cerințe, date) parțial aliniat cu competențele de BI și SQL; nivelul nu este indicat ca senior."
   }
 ]
