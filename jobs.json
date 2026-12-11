@@ -8,49 +8,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
       "machine learning",
-      "Python"
+      "deep learning"
     ],
-    "matchPercentage": 92,
-    "reason": "Poziție de working student în deep learning și data science, direct aliniată competențelor tale de ML și programare Python."
+    "matchPercentage": 86,
+    "reason": "Working student în deep learning și data science, potrivit nivelului și competențelor tehnice."
   },
   {
-    "url": "https://jobs.ropardo.ro/job/junior-bi-developer-transforming-data-into-business-insights-open-for-students/",
-    "title": "Junior BI Developer: Transforming Data into Business Insights - open for students",
+    "url": "https://ropardo.ro/careers/for-students/#applied-research",
+    "title": "Applied Research",
     "company": "ROPARDO SRL",
     "location": [
       "Sibiu",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:34:00.939Z",
+    "date": "2026-12-10T21:32:26.495Z",
     "status": "scraped",
     "tags": [
-      "Power BI",
-      "SQL"
+      "cercetare aplicată",
+      "machine learning"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol junior BI deschis studenților, axat pe transformarea datelor în insight-uri de business, potrivit direct cu BI și analiza datelor."
-  },
-  {
-    "url": "https://www.romania.bnpparibas.com/en/jobs/business-analyste-rrhf-cognos-analytics-with-french/",
-    "title": "Business Analyste RRHF / Cognos Analytics (with French)",
-    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:16:44.535Z",
-    "status": "scraped",
-    "tags": [
-      "Power BI",
-      "SQL"
-    ],
-    "matchPercentage": 68,
-    "reason": "Rol de analiză BI/reporting (Cognos, cerințe, date) parțial aliniat cu competențele de BI și SQL; nivelul nu este indicat ca senior."
+    "matchPercentage": 62,
+    "reason": "Rol de cercetare aplicată într-o companie software, parțial aliniat cu metodologia cercetării și AI, la nivel de început."
   }
 ]
